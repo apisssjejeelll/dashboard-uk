@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Motivasi - Semangat Ujian!</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-content">
+                <img src="image\bubub1.png" alt="Photo Left" class="header-photo">
+                <h1>Dashboard Bububb Jejell</h1>
+                <img src="image\bubub2.png" alt="Photo Right" class="header-photo">
+            </div>
+            <p>Semangat buat Ujian Komprehensif nanti siangg Bububb!!! 💪❤️</p>
+        </div>
+
+        <div class="countdown-section">
+            <div class="countdown-title">
+                ⏰ Waktu menuju Ujian
+            </div>
+            <div class="countdown-timer">
+                <div class="time-unit">
+                    <div class="time-value" id="hours">00</div>
+                    <div class="time-label">Jam</div>
+                </div>
+                <div>:</div>
+                <div class="time-unit">
+                    <div class="time-value" id="minutes">00</div>
+                    <div class="time-label">Menit</div>
+                </div>
+                <div>:</div>
+                <div class="time-unit">
+                    <div class="time-value" id="seconds">00</div>
+                    <div class="time-label">Detik</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid-2">
+            <div class="card">
+                <div class="card-header">
+                    <span style="font-size: 1.5rem;">⚡</span>
+                    <h3>Kata Cemangat</h3>
+                    <p style="margin: 0; margin-top: 3px; font-size: 0.95rem; color: #ff69b4;">
+                        Dibaca sampai abis ya bububb 1-13 💞
+                    </p>
+                </div>
+                <div class="quote-box">
+                    <div class="quote-text" id="quote"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span style="font-size: 1.5rem;">🎯</span>
+                    <h3>Progress siapnya berapa % nihh??</h3>
+                </div>
+                <div class="progress-circle-container">
+                    <div class="progress-circle">
+                        <svg class="progress-ring" width="160" height="160">
+                            <circle
+                                stroke="#e5e7eb"
+                                stroke-width="12"
+                                fill="transparent"
+                                r="70"
+                                cx="80"
+                                cy="80"
+                            />
+                            <circle
+                                id="progress-ring-circle"
+                                class="progress-ring-circle"
+                                stroke="#7c3aed"
+                                stroke-width="12"
+                                fill="transparent"
+                                stroke-linecap="round"
+                                r="70"
+                                cx="80"
+                                cy="80"
+                                stroke-dasharray="439.8"
+                                stroke-dashoffset="439.8"
+                            />
+                        </svg>
+                        <div class="progress-text" id="progress-text">0%</div>
+                    </div>
+                    <div class="slider-container">
+                        <label>Update Kesiapan Bububb:</label>
+                        <input type="range" id="progress-slider" min="0" max="100" value="0">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-bottom: 25px;">
+            <div class="card-header">
+                <span style="font-size: 1.5rem;">🥰</span>
+                <h3>Hati Apiss Berbicara</h3>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value">∞</div>
+                    <div class="stat-label">Cinta Apiss</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">24/7</div>
+                    <div class="stat-label">Mikirin Bububb</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">100%</div>
+                    <div class="stat-label">Sayang ke Bububb</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">🧕🏻</div>
+                    <div class="stat-label">Hanya bubub seorang</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid-2">
+            <div class="card">
+                <div class="card-header">
+                    <span style="font-size: 1.5rem;">📈</span>
+                    <h3>Mood Sekarang</h3>
+                </div>
+                <div class="mood-tracker" id="mood-tracker">
+                    <button class="emoji-btn" data-mood="0">😔</button>
+                    <button class="emoji-btn" data-mood="1">😕</button>
+                    <button class="emoji-btn" data-mood="2">😐</button>
+                    <button class="emoji-btn" data-mood="3">🙂</button>
+                    <button class="emoji-btn active" data-mood="4">😊</button>
+                </div>
+                <div class="tracker-message" id="mood-message">Kasih tau apiss dong, bagaimana mood bububb sekarang 😋</div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <span style="font-size: 1.5rem;">🏆</span>
+                    <h3>Energy Level</h3>
+                </div>
+                <div class="energy-tracker" id="energy-tracker">
+                    <button class="emoji-btn" data-energy="0">🪫</button>
+                    <button class="emoji-btn active" data-energy="1">🔋</button>
+                </div>
+                <div class="tracker-message" id="energy-message">Emm nahh sekarangg energy bububb gimanaa yaaa 🙄</div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-bottom: 25px;">
+            <div class="card-header">
+                <span style="font-size: 1.5rem;">🎶</span>
+                <h3>Lagu Buat Bububb</h3>
+            </div>
+            <div class="music-player">
+                <button class="choose-music-btn" onclick="openMusicModal()">
+                    🎵 Pilih Lagunyaa bubbb
+                </button>
+                <div class="audio-player-container" id="audio-player-container" style="display: none;">
+                    <audio id="audio-player" controls style="width: 100%; border-radius: 12px;">
+                        <source id="audio-source" src="" type="audio/mpeg">
+                        Browser kamu tidak support audio player.
+                    </audio>
+                    <div class="now-playing" id="now-playing"></div>
+                </div>
+                <p style="text-align: center; color: #6b7280; margin-top: 15px; font-size: 0.95rem;">
+                    🎧 Dengerin sambil belajar ya bububb, biar makin semangat! 💖
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-message">
+            <h4>💕 Apiss Yakin Bububb Pasti Bisa! 💕</h4>
+            <p>Bububb udah prepare dengan baik banget nihh. Nanti tinggal tunjukin apa yang udah bububb pelajari yaa.</p>
+            <p>Apiss doain semoga ujiannya lancar, hasilnya memuaskan, dan bububb bisa ngerjain semua soal dengan tenang ya sayang, BISMILLAH 🤲🏻✨</p>
+            <p><strong>Good luck ya bububb Jejell! Kamu hebat dan pasti bisa! Apiss sayang bububb! I LOVE U SO MUCHH 🌟💖</strong></p>
+        </div>
+    </div>
+
+    <div id="energyModal" class="modal">
+        <div class="modal-content">
+            <h3>Bububb capek yaa? 😴</h3>
+            <p style="color: #6b7280; font-size: 1.1rem;">Mau yang mana nih biar semangat lagi?</p>
+            <div class="modal-buttons">
+                <button class="modal-btn btn-kopi" onclick="pilihKopi()">☕ Secangkir Kopi</button>
+                <button class="modal-btn btn-pelukan" onclick="pilihPelukan()">🤗 Pelukan Apiss</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="musicModal" class="modal">
+        <div class="modal-content">
+            <h3>Mau dengerin lagu apa nih bububb? 🎵</h3>
+            <p style="color: #6b7280; font-size: 1.1rem;">Pilih sesuai mood ya sayang! 💕</p>
+            <div class="modal-buttons">
+                <button class="modal-btn btn-indo" onclick="pilihLaguIndo()">🇮🇩 Lagu Indo</button>
+                <button class="modal-btn btn-barat" onclick="pilihLaguBarat()">🌍 Lagu Barat</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
